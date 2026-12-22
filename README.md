@@ -5,7 +5,7 @@ A lightweight Roblox bootstrapper a one-click FastFlag preset.
 
 License Latest release Downloads Stars
 
-Download · Report a bug in mine Discord server :D. 
+Download · Report a bug in mine Discord server :D. https://discord.gg/R99ygA2xz
 
 Riverstrap is a lightweight fork of Fishstrap, which is based on Bloxstrap. It keeps the solid foundation and adds its own neon blue theme and FastFlag presets. Just go with the flow.
 
